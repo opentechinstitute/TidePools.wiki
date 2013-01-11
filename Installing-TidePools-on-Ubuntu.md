@@ -1,6 +1,24 @@
 _Document version 2013-01-10_
 
-_To Do:  Add a **Troubleshooting** section_
+\*\* **_To Do:  Add a "Troubleshooting" section_** \*\*
+
+**As of this writing, the current versions of supporting software are:**
+* Ubuntu 12.10 Quantal
+* Apache 2.2.22
+* PHP 5.4.6-1ubuntu1.1
+* PHP driver for MongoDB: 1.3.2
+* MongoDB 2.2.2
+
+**You can check your versions using the following methods:**
+
+Ubuntu: `lsb_release -a`
+
+Apache: `sudo apachectl -v`
+
+PHP and its MongoDB driver: Create phpinfo.php and view it in your browser as shown below
+
+MongoDB: `mongo --version`
+
 
 ## Installing required applications
 
@@ -67,7 +85,7 @@ You are now ready to set up TidePools.
 
 ## Setting up TidePools
 
-Go to the TidePools GitHub repository at  [https://github.com/opentechinstitute/TidePools](https://github.com/opentechinstitute/TidePools)
+Go to the TidePools GitHub repository at <https://github.com/opentechinstitute/TidePools>  
 On the left, toward the top, click the button labeled 'ZIP' to download the TidePools files as a .zip file
 Select 'Save file' and click OK
 When it's done downloading, go back to the Terminal.  (Note that the tilde '~' shown below is on the upper left, just below the Esc key, on a standard US English keyboard layout.)
