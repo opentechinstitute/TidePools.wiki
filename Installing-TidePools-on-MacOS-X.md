@@ -18,3 +18,9 @@ There are apparently, by default, numerous copies of php.ini in several differen
 
     Path to php.ini file ____________
 
+    Path to add mongo.so extension _____________
+
+    Path to php_error.log ___________
+
+    Path to, and name of, mongo error log _____________
+
