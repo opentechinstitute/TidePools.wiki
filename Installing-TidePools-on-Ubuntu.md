@@ -19,6 +19,15 @@ PHP and its MongoDB driver: Create phpinfo.php and view it in your browser as sh
 
 MongoDB: `mongo --version`
 
+**Path information**
+
+    Path to php.ini file ____________
+
+    Path to add mongo.so extension _____________
+
+    Path to php_error.log ___________
+
+    Path to, and name of, mongo error log _____________
 
 ## Installing required applications
 
