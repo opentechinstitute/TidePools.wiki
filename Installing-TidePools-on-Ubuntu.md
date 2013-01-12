@@ -2,7 +2,7 @@ _Document version 2013-01-10_
 
 \*\* **_To Do:  Add a "Troubleshooting" section_** \*\*
 
-**As of this writing, the current versions of supporting software are:**
+**As of this writing, the current versions of supporting software that will be installed are:**
 * Ubuntu 12.10 Quantal
 * Apache 2.2.22
 * PHP 5.4.6-1ubuntu1.1
