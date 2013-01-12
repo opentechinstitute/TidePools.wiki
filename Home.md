@@ -1,7 +1,18 @@
 Welcome to the TidePools wiki!
 
-**A first draft of wiki-based documentation for this project has been posted:**
+## Installation Guides ##
 
-[Installing TidePools on Ubuntu](https://github.com/opentechinstitute/TidePools/wiki/Installing-TidePools-on-Ubuntu)
+[Ubuntu](https://github.com/opentechinstitute/TidePools/wiki/Installing-TidePools-on-Ubuntu)
+
+[MacOS X](https://github.com/opentechinstitute/TidePools/wiki/Installing-TidePools-on-MacOS-X) (skeleton page, needs more information)
+
+
+## Changelog ##
+
+**2013-01-10** - A skeleton page has been created for Mac installs, to help us gather information
+
+**2013-01-09** - A first draft of wiki-based documentation for this project has been posted, for Ubuntu installs
+
+
 
 
