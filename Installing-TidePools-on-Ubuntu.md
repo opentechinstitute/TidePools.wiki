@@ -86,8 +86,9 @@ This indicates that MongoDB is working.
 
 Open Firefox, go to the address bar, and enter `localhost/phpinfo.php`
 You should see a page with blue boxes full of information about your PHP configuration. This indicates that Apache and PHP are working.
-Hit CTRL-F
-A 'Find' box should appear at the bottom of the window. Type `mongo` and the window should scroll to a heading 'mongo' with information about your MongoDB installation.  This indicates that the PHP driver for MongoDB is working, meaning that PHP is now communicating properly with MongoDB.
+
+Hit CTRL-F on your keyboard.  A 'Find' box should appear at the bottom of the window.  
+Type `mongo` in the box.  The window should scroll to a heading 'mongo' with information about your MongoDB installation.  This indicates that the PHP driver for MongoDB is working, meaning that PHP is now communicating properly with MongoDB.
 
 You are now ready to set up TidePools.
 
