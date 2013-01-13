@@ -14,5 +14,8 @@ Welcome to the TidePools wiki!
 **2013-01-09** - A first draft of wiki-based documentation for this project has been posted, for Ubuntu installs
 
 
+## Project Management ##
+
+[Trello board](https://trello.com/board/tidepools/50c94e60b4fc39733600397d)
 
 
