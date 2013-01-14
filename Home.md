@@ -17,6 +17,7 @@ Welcome to the TidePools wiki!
 ## Project Management ##
 
 [Trello board](https://trello.com/board/tidepools/50c94e60b4fc39733600397d)
+
 [Tumblr of Ideas & Inspiration](http://tidepools-oti.tumblr.com)
 
 
