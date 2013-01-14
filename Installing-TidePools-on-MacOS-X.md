@@ -7,17 +7,23 @@ the Apple menu in the top left-hand corner of your screen.**
 * PHP v.5.3.15 with Suhosin-Patch (cli)
 * Xcode 4.3
 * MacPorts v.2.1.2
-* PHP Driver for MongoDB 
+*** PHP Driver for MongoDB **
 * MongoDB v.2.2.2
 * Docroot folder: /Users/USERNAME/Sites/tidepools.local
 
 **You can check your versions using the following methods:**
-    Mac: sw_vers -productVersion 
-    MAMP: Install the latest version via http://www.mamp.info/en/index.html
-    Apache: httpd -v
-    PHP: php -v
-    PHP Driver for MongoDB: 
-    MongoDB: mongo -v
+    
+Mac: sw_vers -productVersion 
+    
+MAMP: Install the latest version via http://www.mamp.info/en/index.html
+    
+Apache: httpd -v
+
+PHP: php -v
+
+PHP Driver for MongoDB: Create phpinfo.php and view it in your browser as shown below
+
+MongoDB: mongo -v
 
 #Installing Required Applications
 
@@ -80,7 +86,8 @@ Restart Apache. Type in a Terminal window:
 
 	apachectl graceful
 
-Test if PHP is working correctly. Create a new PHP file at /Library/WebServer/Documents/phpinfo.php and put in it:
+Test if PHP is working correctly. Create a new PHP file at /Library/WebServer/Documents/phpinfo.php and paste the following:
+
 	<?php phpinfo(); ?>
 
 Browse to http://localhost/phpinfo.php, and you should see a long page showing your PHP configuration.
@@ -158,7 +165,7 @@ At this prompt, type /etc/pearrc
 	10. Tests directory : /usr/local/pear/tests 
 	11. Name of configuration file : /etc/pearrc 1-11, 'all' or Enter to continue:
 
-At this prompt, type <Enter>
+At this prompt, type Enter
 
 	Would you like to alter php.ini </private/etc/php.ini>? [Y/n] :
 
@@ -169,28 +176,35 @@ Install the PHP MongoDB driver:
 	/usr/local/pear/bin/pecl install mongo
 
 Check for php.ini in /private/etc/php.ini. If it's not there, type the following:
-	cp /private/etc/php.ini.default /private/etc/php.ini 
+	
+        cp /private/etc/php.ini.default /private/etc/php.ini 
 
 Add the following line to php.ini, after searching for 'extension=':
+
 	extension=mongo.so
 
 Restart Apache:
+
 	apachectl graceful
 
 Create a simple test script:
 
-Create a PHP file at /Library/WebServer/Documents/mongodb.php
+    nano /Library/WebServer/Documents/mongodb.php 
 
-	<?php $mongoDB = new Mongo(); $database = $mongoDB->selectDB("example"); $collection = $database->createCollection('TestCollection'); $collection->insert(array(test => 'Test OK')); $retrieved = $collection->find(); foreach ($retrieved as $obj) { echo($obj['test']); } ?>
+Paste the following:
+
+	<?php $mongoDB = new Mongo(); $database = $mongoDB->selectDB("example"); $collection = 
+     $database->createCollection('TestCollection'); $collection->insert(array(test => 'Test OK')); 
+     $retrieved = $collection->find(); foreach ($retrieved as $obj) { echo($obj['test']); } ?>
 
 Test the installation. Browse to http://localhost/mongodb.php. 
 
 If you see the following output, then congratulations, MongoDB is properly installed and 
-configured to work with PHP on your Mac. Happy developing!
+configured to work with PHP on your Mac!
 
 	Test OK
 
-You're now ready to install TidePools
+You're now ready to install TidePools.
 
 #Installing TidePools
 
@@ -202,12 +216,15 @@ hand corner of the Tidepools repo: https://github.com/opentechinstitute/TidePool
 Save it in your Downloads folder: /Users/USERNAME/Downloads
 
 Move the folder to /var/www:
+
 	mv /Users/USERNAME/Downloads/TidePools /var/www/
 
 Create a virtual host file:
+
 	nano /etc/apache2/extra/httpd-vhosts.conf
 	
 Replace the contents of this file with the following:
+
     NameVirtualHost *:8888
     <VirtualHost *:8888>
     DocumentRoot "/var/www/TidePools"
@@ -217,12 +234,15 @@ Replace the contents of this file with the following:
     </VirtualHost>
 
 Edit your /etc/hosts file:
+
 	nano /etc/hosts
 	
 Paste the following at the bottom of the file:
+
 	127.0.0.1       tidepools.localhost
 
 Restart Apache:
+
 	/Applications/MAMP/bin/stopApache.sh
 	/Applications/MAMP/bin/startApache.sh
 	
