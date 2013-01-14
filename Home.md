@@ -4,10 +4,12 @@ Welcome to the TidePools wiki!
 
 [Ubuntu](https://github.com/opentechinstitute/TidePools/wiki/Installing-TidePools-on-Ubuntu)
 
-[MacOS X](https://github.com/opentechinstitute/TidePools/wiki/Installing-TidePools-on-MacOS-X) (skeleton page, needs more information)
+[MacOS X](https://github.com/opentechinstitute/TidePools/wiki/Installing-TidePools-on-MacOS-X) 
 
 
 ## Changelog ##
+
+**2013-01-13** - First draft of Mac OS X documentation uploaded to the wiki.
 
 **2013-01-10** - A skeleton page has been created for Mac installs, to help us gather information
 
