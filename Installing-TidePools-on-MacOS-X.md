@@ -219,6 +219,10 @@ Move the folder to /var/www:
 
 	mv /Users/USERNAME/Downloads/TidePools /var/www/
 
+Uncomment vhost line in extra:
+     
+     **Find vhost line and put this here**
+
 Create a virtual host file:
 
 	nano /etc/apache2/extra/httpd-vhosts.conf
