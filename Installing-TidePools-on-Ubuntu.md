@@ -82,7 +82,7 @@ Save and quit.
 You should now see some information about your MongoDB installation and a prompt '>'
 This indicates that MongoDB is working.
 
-`quit`
+`exit`
 
 Open Firefox, go to the address bar, and enter `localhost/phpinfo.php`
 You should see a page with blue boxes full of information about your PHP configuration. This indicates that Apache and PHP are working.
