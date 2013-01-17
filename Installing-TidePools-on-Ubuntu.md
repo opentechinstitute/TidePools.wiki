@@ -21,13 +21,13 @@ MongoDB: `mongo --version`
 
 **Path information**
 
-    Path to php.ini file ____________
+PHP configuration file: `/etc/php5/apache2/php.ini`
 
-    Path to add mongo.so extension _____________
+Path to add mongo.so extension `_____________`
 
-    Path to php_error.log ___________
+PHP error log: `/var/log/apache2/error.log`
 
-    Path to, and name of, mongo error log _____________
+Path to, and name of, mongo error log `_____________`
 
 ## Installing required applications
 
