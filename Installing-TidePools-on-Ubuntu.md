@@ -15,7 +15,7 @@ Ubuntu: `lsb_release -a`
 
 Apache: `sudo apachectl -v`
 
-PHP and its MongoDB driver: Create phpinfo.php and view it in your browser as shown below
+PHP and its MongoDB driver: Create phpinfo.php and view it in your browser, as described below
 
 MongoDB: `mongo --version`
 
@@ -36,38 +36,38 @@ You'll need Apache, PHP, MongoDB, and the PHP driver for MongoDB (aka MongoDB PE
 Click the menu button (the one on top with the Ubuntu logo)
 In the box, type `term` and you should see 'Terminal' appear.  Click it to open.  The lines below in `code format` indicate things you need to type in at the command line.
 
-    sudo apt-get update
+`sudo apt-get update`
 
-    sudo apt-get install apache2 php5 php5-dev php-pear
+`sudo apt-get install apache2 php5 php5-dev php-pear`
 
 You'll be asked, "do you want to continue (Y/n)?" Hit Enter.  
 Now we're going to configure your system to get the latest stable version of MongoDB.
 
-    sudo apt-key adv --keyserver keyserver.ubuntu.com --recv 7F0CEB10
+`sudo apt-key adv --keyserver keyserver.ubuntu.com --recv 7F0CEB10`
 
-    gksu gedit /etc/apt/sources.list.d/10gen.list
+`gksu gedit /etc/apt/sources.list.d/10gen.list`
 
 The gedit text editor will open.  Enter the following line:
 
-    deb http://downloads-distro.mongodb.org/repo/ubuntu-upstart dist 10gen
+`deb http://downloads-distro.mongodb.org/repo/ubuntu-upstart dist 10gen`
 
 Save and quit.
 
-    sudo apt-get update
+`sudo apt-get update`
 
-    sudo apt-get install mongodb-10gen
+`sudo apt-get install mongodb-10gen`
 
-    sudo pecl install mongo
+`sudo pecl install mongo`
 
-    gksu gedit /etc/php5/apache2/php.ini
+`gksu gedit /etc/php5/apache2/php.ini`
 
-Click Search > Find and type 'dynamic extension dir'
+Click Search > Find and type `dynamic extension dir`
 Two lines below that, there is a blank line.  Click on that blank line, type `extension=mongo.so` and hit Enter to make another blank line.
 Save and quit.
 
-    sudo apachectl restart
+`sudo apachectl restart`
 
-    gksu gedit /var/www/phpinfo.php
+`gksu gedit /var/www/phpinfo.php`
 
 Enter the following 3 lines:
 
@@ -77,12 +77,12 @@ Enter the following 3 lines:
 
 Save and quit.
 
-    mongo
+`mongo`
 
 You should now see some information about your MongoDB installation and a prompt '>'
 This indicates that MongoDB is working.
 
-    quit
+`quit`
 
 Open Firefox, go to the address bar, and enter `localhost/phpinfo.php`
 You should see a page with blue boxes full of information about your PHP configuration. This indicates that Apache and PHP are working.
@@ -100,13 +100,13 @@ On the left, toward the top, click the button labeled 'ZIP' to download the Tide
 Select 'Save file' and click OK
 When it's done downloading, go back to the Terminal.  (Note that the tilde '~' shown below is on the upper left, just below the Esc key, on a standard US English keyboard layout.)
 
-    cd ~/Downloads
+`cd ~/Downloads`
 
-    sudo unzip TidePools-master.zip
+`sudo unzip TidePools-master.zip`
 
 You'll see a list of the files being unzipped.
 
-    sudo mv TidePools-master/* /var/www
+`sudo mv TidePools-master/* /var/www`
 
 Go back to Firefox and enter `localhost` in the address bar.  If you see the main TidePools screen, you have successfully completed this installation.
 
