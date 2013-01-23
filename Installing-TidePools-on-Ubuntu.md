@@ -31,7 +31,10 @@ Path to, and name of, mongo error log `_____________`
 
 ## Installing required applications
 
-You'll need Apache, PHP, MongoDB, and the PHP driver for MongoDB (aka MongoDB PECL extension).  This assumes a fresh install of Ubuntu.
+This howto assumes a fresh install of Ubuntu.  
+Reference: [How to install Ubuntu](http://www.ubuntu.com/download/help/install-desktop-latest)  
+
+You'll need Apache, PHP, MongoDB, and the PHP driver for MongoDB (aka MongoDB PECL extension).  
 
 Click the menu button (the one on top with the Ubuntu logo)
 In the box, type `term` and you should see 'Terminal' appear.  Click it to open.  The lines below in `code format` indicate things you need to type in at the command line.
@@ -41,7 +44,8 @@ In the box, type `term` and you should see 'Terminal' appear.  Click it to open.
 `sudo apt-get install apache2 php5 php5-dev php-pear`
 
 You'll be asked, "do you want to continue (Y/n)?" Hit Enter.  
-Now we're going to configure your system to get the latest stable version of MongoDB.
+Now we're going to configure your system to get the latest stable version of MongoDB.  
+Reference: [How to install MongoDB](http://www.ubuntu.com/download/help/install-desktop-latest)  
 
 `sudo apt-key adv --keyserver keyserver.ubuntu.com --recv 7F0CEB10`
 
@@ -56,6 +60,9 @@ Save and quit.
 `sudo apt-get update`
 
 `sudo apt-get install mongodb-10gen`
+
+Now we install PHP's extension for Mongo.  
+Reference: [Install the PHP driver for MongoDB](http://php.net/manual/en/mongo.installation.php)
 
 `sudo pecl install mongo`
 
@@ -109,10 +116,3 @@ You'll see a list of the files being unzipped.
 `sudo mv TidePools-master/* /var/www`
 
 Go back to Firefox and enter `localhost` in the address bar.  If you see the main TidePools screen, you have successfully completed this installation.
-
-
-## References
-
-[Install Ubuntu](http://www.ubuntu.com/download/help/install-desktop-latest)  
-[Install MongoDB](http://www.ubuntu.com/download/help/install-desktop-latest)  
-[Install the PHP driver for MongoDB](http://php.net/manual/en/mongo.installation.php)
