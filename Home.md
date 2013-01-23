@@ -15,7 +15,7 @@ Welcome to the TidePools wiki!
 
 
 ## Development ##
-[Developer Notes page](https://github.com/opentechinstitute/TidePools/wiki/Developer-Notes)
+[Developer Notes](https://github.com/opentechinstitute/TidePools/wiki/Developer-Notes)
 
 
 ---
