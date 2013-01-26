@@ -2,9 +2,9 @@ Welcome to the TidePools wiki!
 
 ## Installation Guides ##
 
-[Ubuntu](Installing-TidePools-on-Ubuntu)
+[Ubuntu](wiki/Installing-TidePools-on-Ubuntu)
 
-[MacOS X](Installing-TidePools-on-MacOS-X) 
+[MacOS X](wiki/Installing-TidePools-on-MacOS-X) 
 
 
 ## Project Management ##
@@ -15,9 +15,9 @@ Welcome to the TidePools wiki!
 
 
 ## Development ##
-[Coding Standards](Coding-Standards)
+[Coding Standards](wiki/Coding-Standards)
 
-[Program Structure](Program-Structure)
+[Program Structure](wiki/Program-Structure)
 
 
 ---
