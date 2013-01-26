@@ -2,9 +2,9 @@ Welcome to the TidePools wiki!
 
 ## Installation Guides ##
 
-[Ubuntu](https://github.com/opentechinstitute/TidePools/wiki/Installing-TidePools-on-Ubuntu)
+[Ubuntu](Installing-TidePools-on-Ubuntu)
 
-[MacOS X](https://github.com/opentechinstitute/TidePools/wiki/Installing-TidePools-on-MacOS-X) 
+[MacOS X](Installing-TidePools-on-MacOS-X) 
 
 
 ## Project Management ##
@@ -15,12 +15,16 @@ Welcome to the TidePools wiki!
 
 
 ## Development ##
-[Developer Notes](https://github.com/opentechinstitute/TidePools/wiki/Developer-Notes)
+[Coding Standards](Coding-Standards)
+
+[Program Structure](Program-Structure)
 
 
 ---
 
 ## _Changelog_ ##
+
+**2013-01-26** - Added Program Structure wiki page and created link in Development section. Renamed Developer Notes to Coding Standards and updated link.  Converted internal wiki links to relative paths.
 
 **2013-01-22** - Added Development section with link to Developer Notes wiki page
 
