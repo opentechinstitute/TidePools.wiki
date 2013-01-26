@@ -1,4 +1,4 @@
-## 1/22/13 - Coding Standards
+## 1/22/13
 
 **Work in progress includes research and selection of suitable markup and coding standards, and modification of existing syntax to bring it into compliance.  This will give us a clean body of code to work with, making it easier to understand, add new features, and debug.  Standards must be chosen for the following content:**
 
