@@ -146,7 +146,7 @@ Calls: none
 
 
 ### php/rebound.php
-Description:
+Description: loads initial landmarks in map window
 
 Called from: js/tidepoolsframeworks/map_rendering.js
 
