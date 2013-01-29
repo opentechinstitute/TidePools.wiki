@@ -104,8 +104,8 @@ You are now ready to set up TidePools.
 
 Go to the TidePools GitHub repository at <https://github.com/opentechinstitute/TidePools>  
 On the left, toward the top, click the button labeled 'ZIP' to download the TidePools files as a .zip file
-Select 'Save file' and click OK
-When it's done downloading, go back to the Terminal.  (Note that the tilde '~' shown below is on the upper left, just below the Esc key, on a standard US English keyboard layout.)
+Select 'Save file' and click OK.
+When it's done downloading, go back to the Terminal.  (Note that the tilde '~' shown below is on the upper left, just below the ESC key, on a standard US English keyboard layout).
 
 `cd ~/Downloads`
 
@@ -113,6 +113,16 @@ When it's done downloading, go back to the Terminal.  (Note that the tilde '~' s
 
 You'll see a list of the files being unzipped.
 
-`sudo mv TidePools-master/ /var/www`
+Create a localhost directory for Tidepools:
 
-Go back to Firefox and enter `localhost` in the address bar.  If you see the main TidePools screen, you have successfully completed this installation.
+ sudo mkdir /var/www/tidepools.localhost
+
+Move your Tidepools files to this new localhost directory:
+
+`sudo mv ~/Downloads/TidePools-master/* /var/www/tidepools.localhost
+
+Add the following line to your /etc/hosts file ("sudo nano /etc/hosts") so that 'tidepools.localhost' points to your local machine:
+
+ 127.0.0.1    tidepools.localhost
+
+Go back to your web browser and enter `tidepools.localhost` in the address bar.  If you see the main TidePools screen, you have successfully completed this installation.
