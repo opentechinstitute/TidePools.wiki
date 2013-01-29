@@ -113,6 +113,6 @@ When it's done downloading, go back to the Terminal.  (Note that the tilde '~' s
 
 You'll see a list of the files being unzipped.
 
-`sudo mv TidePools-master/* /var/www`
+`sudo mv TidePools-master/ /var/www`
 
 Go back to Firefox and enter `localhost` in the address bar.  If you see the main TidePools screen, you have successfully completed this installation.
