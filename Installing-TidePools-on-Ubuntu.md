@@ -15,7 +15,7 @@ Ubuntu: `lsb_release -a`
 
 Apache: `sudo apachectl -v`
 
-PHP and its MongoDB driver: Create phpinfo.php and view it in your browser, as described below
+PHP and its MongoDB driver: Create `phpinfo.php` and view it in your browser, as described below
 
 MongoDB: `mongo --version`
 
@@ -23,11 +23,9 @@ MongoDB: `mongo --version`
 
 PHP configuration file: `/etc/php5/apache2/php.ini`
 
-Path to add mongo.so extension `_____________`
-
 PHP error log: `/var/log/apache2/error.log`
 
-Path to, and name of, mongo error log `_____________`
+Path to, and name of, mongo error log `/var/log/mongodb/mongodb.log`
 
 ## Installing required applications
 
@@ -115,7 +113,7 @@ You'll see a list of the files being unzipped.
 
 Create a localhost directory for Tidepools:
 
- sudo mkdir /var/www/tidepools.localhost
+ `sudo mkdir /var/www/tidepools.localhost`
 
 Move your Tidepools files to this new localhost directory:
 
