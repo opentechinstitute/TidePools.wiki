@@ -25,7 +25,7 @@ PHP configuration file: `/etc/php5/apache2/php.ini`
 
 PHP error log: `/var/log/apache2/error.log`
 
-Path to, and name of, mongo error log `/var/log/mongodb/mongodb.log`
+MongoDB error log: `/var/log/mongodb/mongodb.log`
 
 ## Installing required applications
 
