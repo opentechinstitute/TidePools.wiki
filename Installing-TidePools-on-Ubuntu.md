@@ -1,4 +1,4 @@
-_Document version 2013-01-10_
+_Document version 2013-01-30_
 
 \*\* **_To Do:  Add a "Troubleshooting" section_** \*\*
 
@@ -23,7 +23,7 @@ MongoDB: `mongo --version`
 
 PHP configuration file: `/etc/php5/apache2/php.ini`
 
-PHP error log: `/var/log/apache2/error.log`
+Apache/PHP error log: `/var/log/apache2/error.log`
 
 MongoDB error log: `/var/log/mongodb/mongodb.log`
 
