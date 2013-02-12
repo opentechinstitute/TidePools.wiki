@@ -43,7 +43,7 @@ In the box, type `term` and you should see 'Terminal' appear.  Click it to open.
 
 You'll be asked, "do you want to continue (Y/n)?" Hit Enter.  
 Now we're going to configure your system to get the latest stable version of MongoDB.  
-Reference: [How to install MongoDB](http://www.ubuntu.com/download/help/install-desktop-latest)  
+Reference: [How to install MongoDB](http://docs.mongodb.org/manual/tutorial/install-mongodb-on-ubuntu/)  
 
 `sudo apt-key adv --keyserver keyserver.ubuntu.com --recv 7F0CEB10`
 
