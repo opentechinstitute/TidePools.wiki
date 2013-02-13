@@ -130,32 +130,32 @@ Go back to your web browser and enter `tidepools.localhost` in the address bar. 
 ** These instructions are based on http://mapbox.com/tilemill/docs/guides/osm-bright-ubuntu-quickstart/ **
 
 Download and install TileMill: http://mapbox.com/tilemill/
-	On Ubuntu, just run the following:
-	sudo add-apt-repository ppa:developmentseed/mapbox
-	sudo apt-get update
-	sudo apt-get install tilemill
+On Ubuntu, just run the following:
+     sudo add-apt-repository ppa:developmentseed/mapbox
+     sudo apt-get update
+     sudo apt-get install tilemill
 
 Test your install by running TileMill, which also sets up some folders needed later on when we install OSM Bright.
 
 Download and install OSM Bright (reference here), which is designed for working with an Open Street Maps database in TileMill
-	git clone https://github.com/mapbox/osm-bright.git
+     git clone https://github.com/mapbox/osm-bright.git
  
 Download dependencies if they're not already installed:
 
 PostgreSQL and PostGIS:
-	sudo apt-get install postgresql postgresql-9.1-postgis
+     sudo apt-get install postgresql postgresql-9.1-postgis
 
 Imposm:
-	sudo aptitude install build-essential python-dev protobuf-	compiler libprotobuf-dev libtokyocabinet-dev python-psycopg2 	libgeos-c1
+     sudo aptitude install build-essential python-dev protobuf-	compiler libprotobuf-dev libtokyocabinet-dev python-psycopg2 libgeos-c1
 
-	sudo apt-get install python-pip
+     sudo apt-get install python-pip
 
-	sudo pip install imposm
+     sudo pip install imposm
 
 Set up a PostgreSQL database and enable PostGIS for your OSM (Open Street Maps) data:
 	
 Adjust access permissions:
-	sudo nano /etc/postgresql/9.1/main/pg_hba.conf
+     sudo nano /etc/postgresql/9.1/main/pg_hba.conf
 
 Scroll to the bottom of this file, and replace all local access permissions with 'trust'. It should look something like this:
 
@@ -169,15 +169,15 @@ Scroll to the bottom of this file, and replace all local access permissions with
      host    all              all          ::1/128		trust
 
 Save and exit, then restart PostgreSQL:
-	sudo /etc/init.d/postgresql restart
+     sudo /etc/init.d/postgresql restart
 
 Next, create your PostGIS database:
-	psql -U postgres -c "create database osm;"
-	psql -U postgres -d osm -f /usr/share/postgresql/9.1/contrib/postgis-2.0/postgis.sql
-	psql -U postgres -d osm -f /usr/share/postgresql/9.1/contrib/postgis-2.0/spatial_ref_sys.sql
-	psql -U postgres -d osm -c "grant all on geometry_columns to osm;"
-	psql -U postgres -d osm -c "grant all on geography_columns to osm;"
-	psql -U postgres -d osm -c "grant all on spatial_ref_sys to osm;"
+     psql -U postgres -c "create database osm;"
+     psql -U postgres -d osm -f /usr/share/postgresql/9.1/contrib/postgis-2.0/postgis.sql
+     psql -U postgres -d osm -f /usr/share/postgresql/9.1/contrib/postgis-2.0/spatial_ref_sys.sql
+     psql -U postgres -d osm -c "grant all on geometry_columns to osm;"
+     psql -U postgres -d osm -c "grant all on geography_columns to osm;"
+     psql -U postgres -d osm -c "grant all on spatial_ref_sys to osm;"
 
 Download and Import OSM Data:
 
@@ -186,6 +186,7 @@ Go to http://metro.teczno.com and look for your city. If it’s available, downl
 If your city is not available here then head to http://download.geofabrik.de/osm/ and look for a region that would contain your city (for example, there are individual states and provinces available for many countries). Download the .osm.pbf version of the file.
 
 With a PBF file downloaded, you can import it with Imposm. Assuming you downloaded the PBF to your Downloads folder, run the following command in the Terminal:
+
     imposm -d osm -m /path/to/osm-bright/imposm-mapping.py --read --write --optimize --deploy-production-tables <data.osm.pbf>
 
 Set up OSM Bright:
@@ -199,7 +200,7 @@ You’ll need to adjust some settings for things like your PostgreSQL connection
     7. Save & close the file. 
 
 Now change to the directory where you extracted OSM Bright, and run:
-	./make.py
+     ./make.py
 
 Now open TileMill. You may need to adjust the configuration settings so that the home directory also points to your OSM Bright project folder. Your new map should appear in the list of available maps. Double click your map and it will load – slowly, the first time. Zoom into the area with your imported data and you should see streets and city features.
 
