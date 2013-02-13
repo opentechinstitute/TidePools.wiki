@@ -218,7 +218,9 @@ Customize your map:
 
 Change style settings through customizing the CSS in the right-hand window. Refer to the CartoCSS section of the MapBox manual for further guidance: http://mapbox.com/tilemill/docs/manual/carto/
 
-Export tiles and import to Tidepools!
+Generate your map in Tile Mill (downloadable program, add layers of GIS data, style it, and export), and turned into .PNG map tiles using https://github.com/pbarry/MBTiles-extractor.
+
+Replace the map zoom level folders in 1.0.0 with your new map folders.
 
 ## Generating Map Tiles Based on a Drawing
 
