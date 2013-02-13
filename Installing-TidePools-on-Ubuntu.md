@@ -129,7 +129,7 @@ Go back to your web browser and enter `tidepools.localhost` in the address bar. 
 
 ** These instructions are based on http://mapbox.com/tilemill/docs/guides/osm-bright-ubuntu-quickstart/ **
 
-1. Download and install TileMill: http://mapbox.com/tilemill/
+Download and install TileMill: http://mapbox.com/tilemill/
 	On Ubuntu, just run the following:
 	sudo add-apt-repository ppa:developmentseed/mapbox
 	sudo apt-get update
@@ -137,10 +137,10 @@ Go back to your web browser and enter `tidepools.localhost` in the address bar. 
 
 Test your install by running TileMill, which also sets up some folders needed later on when we install OSM Bright.
 
-2. Download and install OSM Bright (reference here), which is designed for working with an Open Street Maps database in TileMill
+Download and install OSM Bright (reference here), which is designed for working with an Open Street Maps database in TileMill
 	git clone https://github.com/mapbox/osm-bright.git
  
-3. Download dependencies if they're not already installed:
+Download dependencies if they're not already installed:
 
 PostgreSQL and PostGIS:
 	sudo apt-get install postgresql postgresql-9.1-postgis
@@ -152,7 +152,7 @@ Imposm:
 
 	sudo pip install imposm
 
-4. Set up a PostgreSQL database and enable PostGIS for your OSM (Open Street Maps) data:
+Set up a PostgreSQL database and enable PostGIS for your OSM (Open Street Maps) data:
 	
 Adjust access permissions:
 	sudo nano /etc/postgresql/9.1/main/pg_hba.conf
@@ -165,7 +165,7 @@ Scroll to the bottom of this file, and replace all local access permissions with
      local   all             all                           	trust
      # IPv4 local connections:
      host    all             all           127.0.0.1/32		trust
-    # IPv6 local connections:
+     # IPv6 local connections:
      host    all              all          ::1/128		trust
 
 Save and exit, then restart PostgreSQL:
@@ -179,7 +179,7 @@ Next, create your PostGIS database:
 	psql -U postgres -d osm -c "grant all on geography_columns to osm;"
 	psql -U postgres -d osm -c "grant all on spatial_ref_sys to osm;"
 
-5. Download and Import OSM Data:
+Download and Import OSM Data:
 
 Go to http://metro.teczno.com and look for your city. If it’s available, download the .osm.pbf version of the extract.
 
@@ -188,7 +188,7 @@ If your city is not available here then head to http://download.geofabrik.de/osm
 With a PBF file downloaded, you can import it with Imposm. Assuming you downloaded the PBF to your Downloads folder, run the following command in the Terminal:
     imposm -d osm -m /path/to/osm-bright/imposm-mapping.py --read --write --optimize --deploy-production-tables <data.osm.pbf>
 
-6. Set up OSM Bright
+Set up OSM Bright:
 You’ll need to adjust some settings for things like your PostgreSQL connection information. To do this, open the folder where you’ve extracted OSM Bright to in your file manager and run through the following steps:
     1. Make a copy of configure.sample.py and name it configure.py. 
     2. Open the new configure.py in a text editor. 
@@ -203,7 +203,7 @@ Now change to the directory where you extracted OSM Bright, and run:
 
 Now open TileMill. You may need to adjust the configuration settings so that the home directory also points to your OSM Bright project folder. Your new map should appear in the list of available maps. Double click your map and it will load – slowly, the first time. Zoom into the area with your imported data and you should see streets and city features.
 
-7. Customize your map
+Customize your map:
 Change style settings through customizing the CSS in the right-hand window. Refer to the CartoCSS section of the MapBox manual for further guidance.
 
-8. Export tiles and import to Tidepools!
+Export tiles and import to Tidepools!
