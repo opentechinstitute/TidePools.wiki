@@ -219,3 +219,25 @@ Customize your map:
 Change style settings through customizing the CSS in the right-hand window. Refer to the CartoCSS section of the MapBox manual for further guidance: http://mapbox.com/tilemill/docs/manual/carto/
 
 Export tiles and import to Tidepools!
+
+## Generating Map Tiles Based on a Drawing
+
+If you go to http://tidepools.co/boundingbox.html the map is currently near the area of the conference at Hotel Penn. This is a simple way to find a geographic box in which to create a photoshop/illustrator image of the same ratio. 
+
+If you click on the map, a geocoordinate alert will pop up. You will need this for the next step. If you adjust the window size of your browser, the coordinates will change (it is reading the top left / bottom right of your window). So you can adjust to whatever map ratio you want the conference map to be. So, once your happy, click and copy the coordinates. Then, take a screenshot of the browser window area itself (important as well).
+
+Open MapTiler http://www.maptiler.org/ and choose spherical mercator 
+
+Next screen, add source file. This is the raster image you will use to generate tiles. For now, just use the screenshot from your browser window for testing. Click and georeference. Paste in the geo string from the popup window, the format is: north south east west , the coords should be formatted correctly already, example: "42.36948360324372 42.34246387931521 -83.0332088470459 -83.08874130249023"
+
+Click next, choose WGS84, click next / render / go to the output folder and double click on openlayers.html for a preview (i preview with the openstreetmap layer). 
+
+Hopefully everything is awesome and proportional and geolocated somewhat accurately (it doesn't need to be extremely precise).
+
+Now, you can rock an awesome map. Open the screenshot from before in photoshop or illustrator. You will be using this as a base to get the right pixel coordinates. Make sure the screenshot is only of the window frame of the browser and nothing else. Place your map in however you want, making sure to retain the original screenshot ratio. Afterwards, you will want to double/triple/quadruple the image size of your map, depending on the level of zoom needed (this will look a lot better starting with a vector based map). Save your big image as a PNG.
+
+Bring it back into MapTiler and repeat the first steps, using this new map image instead of the screenshot. 
+
+Success!  ?  Hopefully :) Now, move the maptiler output folder to your tidepools build, placing it inside the 1.0.0 folder.
+
+You need to tell tidepools / leaflet to look for the map in this folder, which will require modifying a line of code in JS.
