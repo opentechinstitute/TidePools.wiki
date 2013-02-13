@@ -197,7 +197,9 @@ With a PBF file downloaded, you can import it with Imposm. Assuming you download
     imposm -d osm -m /path/to/osm-bright/imposm-mapping.py --read --write --optimize --deploy-production-tables <data.osm.pbf>
 
 Set up OSM Bright:
+
 You’ll need to adjust some settings for things like your PostgreSQL connection information. To do this, open the folder where you’ve extracted OSM Bright to in your file manager and run through the following steps:
+
     1. Make a copy of configure.sample.py and name it configure.py. 
     2. Open the new configure.py in a text editor. 
     3. Change config["importer"] = "osm2pgsql" to config["importer"] = "imposm", unless you prefer to use osm2pgsql and have that set up. 
@@ -214,6 +216,6 @@ Now open TileMill. You may need to adjust the configuration settings so that the
 
 Customize your map:
 
-Change style settings through customizing the CSS in the right-hand window. Refer to the CartoCSS section of the MapBox manual for further guidance.
+Change style settings through customizing the CSS in the right-hand window. Refer to the CartoCSS section of the MapBox manual for further guidance: http://mapbox.com/tilemill/docs/manual/carto/
 
 Export tiles and import to Tidepools!
