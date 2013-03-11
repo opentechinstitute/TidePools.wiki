@@ -32,9 +32,8 @@ Loads maps and landmarks from PHP, based on objects inside the browsing window, 
 ### php/image_size.php
 Returns image size of image (to determine proportional content scaling in map_rendering.js).
 
-
 ### php/landmark_feed.php
-Displays list view of landmarks currently on map. 
+Displays list view of appropriate landmarks, either those currently on map or those returned from search results.
 
 ### php/landmark_feed_shouts.php
 Displays list view of most recent comments from landmarks currently on map.
