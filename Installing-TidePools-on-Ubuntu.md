@@ -27,6 +27,8 @@ Apache/PHP error log: `/var/log/apache2/error.log`
 
 MongoDB error log: `/var/log/mongodb/mongodb.log`
 
+MongoDB data: `/var/lib/mongodb`
+
 ## Installing required applications
 
 This howto assumes a fresh install of Ubuntu.  
