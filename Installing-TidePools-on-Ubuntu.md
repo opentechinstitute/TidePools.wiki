@@ -1,4 +1,4 @@
-_Document version 2013-01-30_
+_Document version 2013-03-14_
 
 \*\* **_To Do:  Add a "Troubleshooting" section_** \*\*
 
@@ -45,7 +45,7 @@ In the box, type `term` and you should see 'Terminal' appear.  Click it to open.
 
 You'll be asked, "do you want to continue (Y/n)?" Hit Enter.  
 Now we're going to configure your system to get the latest stable version of MongoDB.  
-Reference: [How to install MongoDB](http://docs.mongodb.org/manual/tutorial/install-mongodb-on-ubuntu/)  
+Reference: [How to install MongoDB on Ubuntu](http://docs.mongodb.org/manual/tutorial/install-mongodb-on-ubuntu/)  
 
 `sudo apt-key adv --keyserver keyserver.ubuntu.com --recv 7F0CEB10`
 
@@ -62,7 +62,7 @@ Save and quit.
 `sudo apt-get install mongodb-10gen`
 
 Now we install PHP's extension for Mongo.  
-Reference: [Install the PHP driver for MongoDB](http://php.net/manual/en/mongo.installation.php)
+Reference: [Installing the PHP driver for MongoDB](http://php.net/manual/en/mongo.installation.php)
 
 `sudo pecl install mongo`
 
