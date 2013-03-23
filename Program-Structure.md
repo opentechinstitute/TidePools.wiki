@@ -75,4 +75,4 @@ Placeholder for recording new users to Mongo database.
 Removes landmark from Database.
 
 ### php/tidepools_variables.php
-Universal variables for tidepools php functions. Holds name of Mongo collection right now.
+Universal variables for tidepools php functions. Holds name of Mongo collection right now, and arrays used for search and dynamic menu generation.
