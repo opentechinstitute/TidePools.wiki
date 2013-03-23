@@ -1,33 +1,33 @@
 ## HTML (full listing)
 
-### index.html
-Main loading page
-
 ### boundingbox.html
 Temporary document for finding box shaped geo coordinates of an area based on window size of the web browser. This is used for building custom map tiles and including the geodata map area. 
 
-## JavaScript (partial listing, js/resources/ omitted)
+## JavaScript (partial listing, assets/js/resources/ omitted)
 
-### js/tidepools.js
+### assets/js/tidepools.js
 Main Tidepools loading script, specifying local, cloud or hybrid map tiles, loading maps, landmarks and optional APIs. There are additional customization settings here too.
 
-### js/tidepoolsframeworks/API_collect.js
+### assets/js/tidepoolsframeworks/API_collect.js
 If tidepools.js is set to load APIs, they are done here, by populating new map layers with representational landmarks for each API pulled from various sources. 
 
-### js/tidepoolsframeworks/dragdrop.js
+### assets/js/tidepoolsframeworks/dragdrop.js
 Handler for drag dropping landmarks onto maps with various drop zones and creates a copy of what a user is dragging as a visual reference when dragging.  
 
-### js/tidepoolsframeworks/global_functions.js
+### assets/js/tidepoolsframeworks/global_functions.js
 Universal variables for all tidepools JS scripts. jQuery handlers for submitting landmarks, maps, comments to PHP. Dynamic content sizing functions (changing scroll view based on window size, etc.). Mobile check function to determine if user is on mobile device.
 
-### js/tidepoolsframeworks/landmark_functions.js
+### assets/js/tidepoolsframeworks/landmark_functions.js
 Functions related to interacting with landmarks, from drag dropping handlers, including hidden values in form submissions, deleting landmarks, etc. 
 
-### js/tidepoolsframeworks/map_rendering.js
+### assets/js/tidepoolsframeworks/map_rendering.js
 Loads maps and landmarks from PHP, based on objects inside the browsing window, handles landmark drawing and re-drawing based on zoom and pans from user. 
 
 
 ## PHP (full listing)
+
+### index.php
+Main loading page
 
 ### php/image_size.php
 Returns image size of image (to determine proportional content scaling in map_rendering.js).
@@ -40,6 +40,12 @@ Displays list view of most recent comments from landmarks currently on map.
 
 ### php/landmark_feed_single.php
 Displays a single landmarks comment feed and general status. 
+
+### php/landmark_filters_menu.php
+Dynamically generates landmark filters menu, based on array stored in tidepools_variables.php
+
+### php/landmark_menu.php
+Dynamically generates landmark menu, based on array stored in tidepools_variables.php
 
 ### php/maps_collect.php
 Finding all map layers visible to the current user. 
