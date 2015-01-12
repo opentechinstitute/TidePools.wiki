@@ -1,6 +1,6 @@
 Prerequisites: CentOS Netinstall ISO image, or a bare-bones CentOS server installation
 
-Prepare:
+Prepare:  
 1 Install CentOS 6.6, or obtain a clean CentOS system
 
 2 Update the system:  
