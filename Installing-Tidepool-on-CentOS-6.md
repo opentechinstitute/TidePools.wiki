@@ -48,7 +48,7 @@ Prepare:
 10 Create a file in /var/www/html called phpinfo.php
 `sudo vi /var/www/html/phpinfo.php`
 
-11 Insert the following into it:
+11 Insert the following into it:  
 `<?php`  
     `phpinfo();`  
 `?>`  
